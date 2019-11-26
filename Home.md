@@ -2,4 +2,4 @@
 
 These are notes for my D&D campaign. 
 
-**Spoilers ahead**
+**!!!Spoilers ahead!!!**
